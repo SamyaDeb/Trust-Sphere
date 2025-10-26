@@ -1,0 +1,38 @@
+# Dependencies
+*node_modules/
+charity-frontend/.next
+
+# Build outputs
+dist/
+build/
+artifacts/
+cache/
+coverage/
+
+# Environment variables
+.env
+.env.local
+.env*.local
+
+# Logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+*.zip
+
+# GitHub Desktop app
+GitHub Desktop*.app/
+
+# IDE
+.vscode/
+.idea/
+
+# Testing
+test/
+test-styles/
+
+# Temporary files
+temp/
+uploads/

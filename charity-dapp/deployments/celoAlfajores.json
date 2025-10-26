@@ -1,0 +1,11 @@
+{
+  "contractName": "CharityPlatform",
+  "contractAddress": "0x5808c60b53e6dba66bfaec8cfec28083d5ab90f7",
+  "deployer": "0x74E36d4A7b33057e3928CE4bf4C8C53A93361C34",
+  "network": "celoAlfajores",
+  "chainId": 44787,
+  "transactionHash": "0x44442982cf4074be1fbecfa1362c0744556d6acfbceadab6cea0de22c1db68e1",
+  "gasUsed": "917815",
+  "deployedAt": "2025-10-25T22:55:34.092Z",
+  "admin": "0x74E36d4A7b33057e3928CE4bf4C8C53A93361C34"
+}

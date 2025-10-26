@@ -1,0 +1,39 @@
+{
+  "name": "charity-dapp",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy": "hardhat run scripts/deploy.ts --network celoSepolia",
+    "deploy-charity": "hardhat run scripts/deployCharity.ts --network celoSepolia",
+    "interact": "hardhat run scripts/interact.ts --network celoSepolia",
+    "charity": "hardhat run scripts/charity-operations.ts --network celoSepolia",
+    "verify": "hardhat run scripts/verify-contract.ts --network celoSepolia",
+    "find": "hardhat run scripts/find-contract.ts",
+    "test-ethers": "hardhat run scripts/test-ethers.ts",
+    "example": "hardhat run scripts/ethers-example.ts",
+    "test-hre": "hardhat run scripts/test-hre.ts",
+    "ethers": "hardhat run scripts/ethers-interact.ts --network celoSepolia",
+    "admin": "hardhat run scripts/admin-operations.ts --network celoSepolia",
+    "node": "hardhat node",
+    "clean": "hardhat clean"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ignition": "^3.0.3",
+    "@nomicfoundation/hardhat-toolbox-viem": "^5.0.0",
+    "@types/node": "^22.18.12",
+    "dotenv": "^16.4.5",
+    "ethers": "^6.13.2",
+    "forge-std": "github:foundry-rs/forge-std#v1.9.4",
+    "hardhat": "^3.0.9",
+    "ts-node": "^10.9.2",
+    "typescript": "~5.8.0",
+    "viem": "^2.38.4"
+  }
+}
