@@ -197,10 +197,6 @@ charity-frontend/
 - Role-based access control (Admin, Organizer, Donor)
 - Smart contract audits recommended
 
-## 📝 License
-
-This project is licensed under the MIT License.
-
 ## 🤝 Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
@@ -211,7 +207,7 @@ For questions or support, please open an issue on GitHub.
 
 ## 🙏 Acknowledgments
 
-- Built with ❤️ using Celo blockchain
+- Built with using Celo blockchain
 - Inspired by transparent charitable giving
 - Powered by Web3 technology
 
